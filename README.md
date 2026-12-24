@@ -11,5 +11,6 @@ pip install -r requirements-dev.txt
 python -m uvicorn app:app
 
 
-- Запуск с ошибкой: https://github.com/dimadedmoroz/python/actions/runs/...
-- Запуск после исправления: https://github.com/dimadedmoroz/python/actions/runs/...
+https://github.com/dimadedmoroz/python/actions/runs/51686279181/job/159773535098?pr=1 error
+
+https://github.com/dimadedmoroz/python/actions/runs/51686911909/job/159775606898?pr=1 после исправления
