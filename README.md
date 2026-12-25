@@ -77,5 +77,8 @@ curl -i [http://127.0.0.1:8000/state](http://127.0.0.1:8000/state)
 ## GitHub Actions (PR)
 
 - Pull Request: https://github.com/dimadedmoroz/python/pull/1
-- Запуск с ошибкой: <вставить ссылку на упавший запуск из PR>
-- Запуск после исправления: <вставить ссылку на успешный запуск из PR>
+
+- Запуск с ошибкой: 
+https://github.com/dimadedmoroz/python/actions/runs/51686279181/job/159773535098?pr=1
+
+- Запуск после исправления: https://github.com/dimadedmoroz/python/actions/runs/51686911909/job/159775606898?pr=1
